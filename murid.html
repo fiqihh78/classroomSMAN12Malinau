@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Materi Murid</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="bg" onload="cekLogin('murid'); tampilMurid()">
+    <header class="header">
+      <h3>📘 Materi Pembelajaran</h3>
+      <div class="header-btn">
+        <button onclick="toggleDark()">🌙</button>
+        <button onclick="logout()">🚪 Logout</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <p id="notif"></p>
+
+      <input id="searchMurid" placeholder="🔍 Cari mata pelajaran" onkeyup="tampilMurid()" />
+
+      <div id="listMurid"></div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

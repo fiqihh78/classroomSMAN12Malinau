@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Guru</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="bg" onload="cekLogin('guru'); tampilGuru()">
+    <header class="header">
+      <h3>📊 Dashboard Guru</h3>
+      <div class="header-btn">
+        <button onclick="toggleDark()">🌙</button>
+        <button onclick="logout()">🚪 Logout</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- UPLOAD -->
+      <section class="card">
+        <h4>📤 Upload Materi</h4>
+        <input id="mapel" placeholder="Mata Pelajaran" />
+        <input id="file" type="file" />
+        <textarea id="ket" placeholder="Keterangan materi"></textarea>
+        <button onclick="upload()">⬆ Upload</button>
+      </section>
+
+      <!-- LIST -->
+      <section class="card">
+        <input id="searchGuru" placeholder="🔍 Cari mapel" onkeyup="tampilGuru()" />
+        <div id="listGuru"></div>
+      </section>
+    </main>
+
+    <!-- EDIT -->
+    <div id="editBox" class="center hidden">
+      <div class="card">
+        <h4>✏ Edit Materi</h4>
+        <input id="emapel" placeholder="Mata Pelajaran" />
+        <textarea id="eket" placeholder="Keterangan"></textarea>
+        <div class="flex">
+          <button onclick="simpanEdit()">💾 Simpan</button>
+          <button onclick="batalEdit()">❌ Batal</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

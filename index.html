@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Learning Sekolah</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg">
+    <div class="center">
+      <div class="card" style="max-width: 420px; width: 100%">
+        <h2>📚 E-Learning Sekolah</h2>
+
+        <!-- PILIH LOGIN -->
+        <button onclick="pilihRole('guru')">👨‍🏫 Login Guru</button>
+        <button onclick="pilihRole('murid')">👩‍🎓 Login Murid</button>
+
+        <hr />
+
+        <!-- TAMBAH AKUN GURU -->
+        <h4>➕ Tambah Akun Guru</h4>
+        <input id="newNama" placeholder="Nama Guru (contoh: Pak Budi)" />
+        <input id="newUser" placeholder="Username Guru" />
+        <input id="newPass" type="password" placeholder="Password Guru" />
+        <button onclick="tambahGuru()">Tambah Akun Guru</button>
+        <p id="infoGuru"></p>
+
+        <hr />
+
+        <!-- RESET PASSWORD -->
+        <h4>🔑 Reset Password Guru</h4>
+        <input id="resetUser" placeholder="Username Guru" />
+        <input id="resetPass" type="password" placeholder="Password Baru" />
+        <button onclick="resetPassword()">Reset Password</button>
+        <p id="infoReset"></p>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
